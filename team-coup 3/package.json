@@ -1,0 +1,19 @@
+{
+  "name": "team-coup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online team Coup: room codes, 4-6 players, bots, Nordic faces. Runs on Cloudflare Workers + Durable Objects.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node test/engine.test.mjs",
+    "format": "prettier --write .",
+    "check": "prettier --check . && npm test"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2",
+    "wrangler": "^4.0.0"
+  }
+}
